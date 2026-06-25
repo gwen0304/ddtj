@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book Interaktif Premium: Pengenalan Kabel Jaringan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <i class="fa-solid fa-network-wired"></i>
+            <h1>DDTJ EduBook v4.0</h1>
+        </div>
+        <div class="top-controls">
+            <button class="btn-action" id="btn-tts-play"><i class="fa-solid fa-volume-high"></i> Baca</button>
+            <button class="btn-action btn-danger-custom" id="btn-tts-stop"><i class="fa-solid fa-stop"></i> Diam</button>
+            <button class="btn-action" id="btn-bookmark-add"><i class="fa-solid fa-bookmark"></i> Bookmark</button>
+        </div>
+    </header>
+
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="progress-box">
+                <div class="progress-header">
+                    <span>Progress Belajar</span>
+                    <span id="txt-progress">0%</span>
+                </div>
+                <div class="track-bg">
+                    <div class="track-fill" id="bar-progress"></div>
+                </div>
+            </div>
+
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-link active" data-id="0"><i class="fa-solid fa-book-open"></i> Cover Modul</li>
+                    <li class="nav-link" data-id="1"><i class="fa-solid fa-circle-info"></i> Petunjuk Penggunaan</li>
+                    <li class="nav-link" data-id="2"><i class="fa-solid fa-list-ol"></i> Daftar Isi</li>
+                    <li class="nav-link" data-id="3"><i class="fa-solid fa-layer-group"></i> Kegiatan 1: Apersepsi</li>
+                    <li class="nav-link" data-id="4"><i class="fa-solid fa-cable-car"></i> Kegiatan 2: Kabel UTP</li>
+                    <li class="nav-link" data-id="5"><i class="fa-solid fa-bolt"></i> Kegiatan 3: Fiber Optik</li>
+                    <li class="nav-link" data-id="6"><i class="fa-solid fa-code-compare"></i> Kegiatan 4: Komparasi</li>
+                    <li class="nav-link" data-id="7"><i class="fa-solid fa-gamepad"></i> Quiz Evaluasi Mandiri</li>
+                    <li class="nav-link" data-id="8"><i class="fa-solid fa-graduation-cap"></i> Daftar Pustaka</li>
+                    <li class="nav-link" data-id="9"><i class="fa-solid fa-user-tie"></i> Profil Pengajar</li>
+                </ul>
+            </nav>
+
+            <div class="bookmark-section">
+                <h4 style="font-size: 11px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; letter-spacing: 1px;">Penanda Anda</h4>
+                <ul id="list-bookmarks" style="list-style: none; font-size: 13px; color: var(--primary); display: flex; flex-direction: column; gap: 6px;">
+                    <li style="color: var(--text-muted); font-style: italic;">Belum ada penanda halaman.</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="content-viewport">
+            
+            <section class="page-card active" id="p0">
+                <div class="cover-layout">
+                    <span class="kegiatan-tag">Fase E / Kelas X SMK</span>
+                    <h1>Pengenalan Kabel Jaringan</h1>
+                    <p style="text-align: center; font-size: 18px; color: var(--primary); margin-bottom: 20px;">Dasar-Dasar Teknik Jaringan Komputer dan Telekomunikasi</p>
+                    
+                    <div style="margin: 40px 0; background: rgba(255,255,255,0.02); padding: 40px 30px; border-radius: 16px; border: 1px dashed var(--border);">
+                        <i class="fa-solid fa-gamepad" style="font-size: 80px; color: var(--primary); margin-bottom: 20px; display: block; filter: drop-shadow(0 0 15px var(--primary-glow));"></i>
+                        <p style="text-align: center; color: var(--text-main); font-size: 16px;">E-Book Interaktif Gamifikasi (Edisi Mini-Games di Setiap Kegiatan)</p>
+                    </div>
+
+                    <p style="text-align: center; font-weight: 600; color: #fff; font-size: 18px;">Penyusun: EKA PRASETYA BUDI MULYAWAN</p>
+                    <p style="text-align: center; font-size: 14px; color: var(--text-muted); margin-bottom: 30px;">Tahun Penyusunan: 2026</p>
+                    <button class="btn-gradient" onclick="shiftPage(1)">Mulai Pembelajaran <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <section class="page-card" id="p1">
+                <h2>📖 Petunjuk Penggunaan Media</h2>
+                <hr style="border-color: var(--border); margin-bottom: 20px;">
+                <p>Gunakan petunjuk operasional berikut untuk memudahkan proses eksplorasi ilmu:</p>
+                <div class="box-highlight">
+                    <p style="margin: 0; color: #fff;">1. <strong>Navigasi Menu:</strong> Klik barisan navigasi di sebelah kiri atau gunakan tombol kendali halaman di bawah kartu ini.</p>
+                </div>
+                <div class="box-highlight" style="border-left-color: var(--accent);">
+                    <p style="margin: 0; color: #fff;">2. <strong>Audio Asisten:</strong> Jika lelah membaca, klik tombol <strong>"Baca"</strong> di bar atas agar AI membacakan materi untuk Anda.</p>
+                </div>
+                <div class="box-highlight" style="border-left-color: var(--success);">
+                    <p style="margin: 0; color: #fff;">3. <strong>Mini Games Interaktif:</strong> Selesaikan misi permainan atau teka-teki interaktif di setiap akhir bab untuk membuka rahasia arsitektur jaringan komputer.</p>
+                </div>
+            </section>
+
+            <section class="page-card" id="p2">
+                <h2>🗂️ Peta Aktivitas Belajar</h2>
+                <hr style="border-color: var(--border); margin-bottom: 20px;">
+                <div class="toc-grid">
+                    <div class="toc-node" onclick="shiftPage(3)"><i class="fa-solid fa-compass"></i> <div><h4>Aktivitas 1</h4><p style="margin:0; font-size:12px;">Pengantar Konsep LAN</p></div></div>
+                    <div class="toc-node" onclick="shiftPage(4)"><i class="fa-solid fa-circle-nodes"></i> <div><h4>Aktivitas 2</h4><p style="margin:0; font-size:12px;">Karakteristik Kabel UTP</p></div></div>
+                    <div class="toc-node" onclick="shiftPage(5)"><i class="fa-solid fa-lightbulb"></i> <div><h4>Aktivitas 3</h4><p style="margin:0; font-size:12px;">Karakteristik Serat Optik</p></div></div>
+                    <div class="toc-node" onclick="shiftPage(6)"><i class="fa-solid fa-shuffle"></i> <div><h4>Aktivitas 4</h4><p style="margin:0; font-size:12px;">Komparasi & Kasus Lapangan</p></div></div>
+                    <div class="toc-node" onclick="shiftPage(7)"><i class="fa-solid fa-trophy"></i> <div><h4>Quiz Akhir</h4><p style="margin:0; font-size:12px;">10 Soal Evaluasi Kompetensi</p></div></div>
+                </div>
+            </section>
+
+            <section class="page-card" id="p3">
+                <span class="kegiatan-tag">Kegiatan Pembelajaran 1</span>
+                <h2>Apersepsi & Pengantar Jaringan Komputer</h2>
+                
+                <div class="box-highlight">
+                    <h4><i class="fa-solid fa-bullseye"></i> Target Capaian</h4>
+                    <p style="margin:0; font-size:14px;">Peserta didik mampu memahami konsep dasar jaringan komputer secara menyeluruh, meliputi pengertian, fungsi, dan manfaat dalam kehidupan sehari-hari maupun industri.</p>
+                </div>
+
+                <h3>1. Pengertian Jaringan Komputer</h3>
+                <p>Jaringan komputer adalah sebuah sistem yang terdiri atas dua atau lebih perangkat komputer serta perangkat jaringan lainnya yang saling terhubung menggunakan media transmisi (baik kabel maupun nirkabel) untuk melakukan komunikasi data. Di era digital saat ini, jaringan komputer menjadi tulang punggung seluruh aktivitas teknologi informasi, mulai dari pengiriman pesan instan hingga manajemen pusat data (*data center*) global.</p>
+
+                <h3>2. Fungsi dan Perangkat Jaringan</h3>
+                <p>Fungsi utama jaringan adalah menghubungkan berbagai simpul (*nodes*) agar dapat saling berinteraksi secara cepat dan aman. Untuk membangun ekosistem ini, diperlukan integrasi perangkat keras khusus. Perangkat tersebut meliputi komputer *end-user* (PC/Laptop), *Switch* (penghubung komputer dalam satu jaringan lokal), *Router* (penghubung antarjaringan atau ke internet), serta media transmisi fisik.</p>
+
+                <div class="game-box">
+                    <h4>🎮 Mini-Game 1: Penyusun Komponen Jaringan</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Misi: Urutkan alur koneksi internet yang benar dari pusat ke perangkat pengguna dengan menekan tombol secara berurutan!</p>
+                    <div class="game-flex" id="g1-buttons">
+                        <button class="btn-game" onclick="playGame1('Komputer')">Komputer (PC)</button>
+                        <button class="btn-game" onclick="playGame1('Internet')">Internet (ISP)</button>
+                        <button class="btn-game" onclick="playGame1('Switch')">Switch</button>
+                        <button class="btn-game" onclick="playGame1('Router')">Router</button>
+                    </div>
+                    <div id="g1-status" style="margin-top: 15px; font-weight: bold; color: var(--primary);">Alur saat ini: -</div>
+                </div>
+            </section>
+
+            <section class="page-card" id="p4">
+                <span class="kegiatan-tag">Kegiatan Pembelajaran 2</span>
+                <h2>Mengenal Media Kabel UTP</h2>
+                
+                <div class="box-highlight">
+                    <h4><i class="fa-solid fa-bullseye"></i> Target Capaian</h4>
+                    <p style="margin:0; font-size:14px;">Peserta didik mampu mengidentifikasi jenis-jenis kabel jaringan, menjelaskan karakteristik, dan menentukan fungsi kabel UTP.</p>
+                </div>
+
+                <h3>1. Pengertian & Karakteristik Kabel UTP</h3>
+                <p>Kabel <strong>UTP (Unshielded Twisted Pair)</strong> merupakan salah satu media transmisi kabel yang paling populer digunakan untuk membangun jaringan lokal (*Local Area Network* / LAN). Kabel ini terdiri atas untaian kabel tembaga berpasangan yang dipilin (twisted) satu sama lain dengan tujuan meminimalkan gangguan induksi elektrik atau gangguan silang (*crosstalk*) antar-kabel. Sesuai namanya (*unshielded*), kabel ini tidak memiliki pelindung aluminium foil eksternal.</p>
+
+                <h3>2. Spesifikasi Teknis Inti</h3>
+                <ul>
+                    <li><strong>Memiliki 8 Warna Kabel Inti:</strong> Jingga, Putih-Jingga, Hijau, Putih-Hijau, Biru, Putih-Biru, Cokelat, dan Putih-Cokelat.</li>
+                    <li><strong>Konektor Standar:</strong> Menggunakan konektor tipe <strong>RJ-45</strong> untuk dipasangkan ke port LAN perangkat aktif.</li>
+                    <li><strong>Batas Jarak Jangkau Maksimal:</strong> Panjang pengiriman data optimal tanpa alat penguat (*repeater*) adalah <strong>100 meter</strong>.</li>
+                </ul>
+
+                <div class="game-box">
+                    <h4>🎮 Mini-Game 2: Detektif Warna UTP</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Misi: Tebak 4 warna utama penyusun inti kabel UTP di bawah ini yang dipilin dengan kombinasi warna putih!</p>
+                    <div class="grid-colors">
+                        <div class="color-pill" onclick="playGame2('Jingga', this)"><div class="color-dot" style="background:#f97316;"></div><span>Jingga</span></div>
+                        <div class="color-pill" onclick="playGame2('Merah', this)"><div class="color-dot" style="background:#ef4444;"></div><span>Merah</span></div>
+                        <div class="color-pill" onclick="playGame2('Hijau', this)"><div class="color-dot" style="background:#22c55e;"></div><span>Hijau</span></div>
+                        <div class="color-pill" onclick="playGame2('Kuning', this)"><div class="color-dot" style="background:#eab308;"></div><span>Kuning</span></div>
+                        <div class="color-pill" onclick="playGame2('Biru', this)"><div class="color-dot" style="background:#3b82f6;"></div><span>Biru</span></div>
+                        <div class="color-pill" onclick="playGame2('Cokelat', this)"><div class="color-dot" style="background:#78350f;"></div><span>Cokelat</span></div>
+                    </div>
+                    <div id="g2-status" style="margin-top: 15px; font-weight: bold; color: var(--accent);">Ditemukan: 0 dari 4 warna standar.</div>
+                </div>
+            </section>
+
+            <section class="page-card" id="p5">
+                <span class="kegiatan-tag">Kegiatan Pembelajaran 3</span>
+                <h2>Mengenal Kabel Fiber Optik</h2>
+                
+                <div class="box-highlight">
+                    <h4><i class="fa-solid fa-bullseye"></i> Target Capaian</h4>
+                    <p style="margin:0; font-size:14px;">Peserta didik mampu menjelaskan karakteristik kabel Fiber Optik, cara kerja, dan aplikasinya untuk jaringan skala luas.</p>
+                </div>
+
+                <h3>1. Struktur & Konsep Kerja Fiber Optik</h3>
+                <p>Kabel <strong>Fiber Optik (Serat Optik)</strong> adalah teknologi media transmisi canggih yang terbuat dari serat kaca atau plastik murni berkualitas tinggi yang sangat halus. Berbeda dengan kabel UTP yang mentransmisikan data dalam bentuk sinyal listrik, kabel Fiber Optik mentransmisikan data digital dengan mengubahnya menjadi pulsa gelombang <strong>cahaya</strong>. Sinyal cahaya dipantulkan di dalam dinding inti kaca secara konstan hingga mencapai tujuan.</p>
+
+                <h3>2. Keunggulan Utama Kabel Fiber Optik</h3>
+                <ul>
+                    <li><strong>Kecepatan Transfer Data Sangat Tinggi:</strong> Mampu menghantarkan bandwidth berkapasitas raksasa hingga satuan Gigabit dan Terabit per sekon.</li>
+                    <li><strong>Kebal Terhadap Gangguan Elektromagnetik:</strong> Karena berbahan dasar kaca murni (bukan logam), kabel ini tidak terpengaruh oleh gelombang induksi elektromagnetik sekelilingnya, aman dari petir.</li>
+                </ul>
+
+                <div class="game-box">
+                    <h4>🎮 Mini-Game 3: Saklar Gelombang Cahaya</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Misi: Fiber optik mentransmisikan data menggunakan apa? Aktifkan saklar yang benar untuk menembakkan data!</p>
+                    <div class="game-flex">
+                        <button class="btn-game" onclick="playGame3('Listrik')"><i class="fa-solid fa-bolt"></i> Aliran Listrik</button>
+                        <button class="btn-game" onclick="playGame3('Cahaya')"><i class="fa-solid fa-lightbulb"></i> Pulsa Cahaya</button>
+                        <button class="btn-game" onclick="playGame3('Suara')"><i class="fa-solid fa-volume-high"></i> Gelombang Suara</button>
+                    </div>
+                    <div id="g3-status" style="margin-top: 15px; font-weight: bold; color: var(--success);">Status: Laser padam.</div>
+                </div>
+            </section>
+
+            <section class="page-card" id="p6">
+                <span class="kegiatan-tag">Kegiatan Pembelajaran 4</span>
+                <h2>Analisis Komparasi & Studi Kasus</h2>
+                
+                <h3>1. Matriks Komparasi Teknis</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter Teknis</th>
+                            <th>Kabel UTP (Tembaga)</th>
+                            <th>Kabel Fiber Optik (Kaca)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Media Rambatan</strong></td>
+                            <td>Arus Listrik Tembaga</td>
+                            <td>Gelombang Cahaya Laser</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Batas Jarak Jangkau</strong></td>
+                            <td>Maksimal 100 Meter</td>
+                            <td>Hingga Puluhan Kilometer (Km)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Interferensi Elektromagnetik</strong></td>
+                            <td>Rentan Terganggu</td>
+                            <td>Tahan Gangguan (Kebal Total)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="game-box">
+                    <h4>🎮 Mini-Game 4: Simulator Desainer Infrastruktur</h4>
+                    <p style="font-size: 14px; color: var(--text-muted);">Kasus: Kamu harus menghubungkan jaringan komputer kantor pusat ke gedung cabang baru yang berjarak 5 Kilometer. Kabel mana yang kamu pasang?</p>
+                    <div class="game-flex">
+                        <button class="btn-game" onclick="playGame4('UTP')">Gelar Kabel UTP Tembaga</button>
+                        <button class="btn-game" onclick="playGame4('FO')">Gelar Kabel Fiber Optik Kaca</button>
+                    </div>
+                    <div id="g4-status" style="margin-top: 15px; font-weight: bold; color: var(--danger);">Keputusan teknis: Menunggu pilihan...</div>
+                </div>
+            </section>
+
+            <section class="page-card" id="p7">
+                <h2>📋 Uji Evaluasi Capaian Akhir</h2>
+                <hr style="border-color: var(--border); margin-bottom: 20px;">
+                
+                <div id="quiz-prime">
+                    <p>Uji kompetensi berpikir kritis dengan menjawab 10 butir pertanyaan evaluasi formatif berikut secara cermat:</p>
+                    <button class="btn-gradient" style="margin-top: 15px;" onclick="initiateQuizMaster()">Mulai Ujian Mandiri</button>
+                </div>
+
+                <div id="quiz-playground" class="hidden">
+                    <div style="display:flex; justify-content:space-between; margin-bottom:20px; font-weight:700; color:var(--primary);">
+                        <span id="quiz-lbl-progress">Soal 1 dari 10</span>
+                        <span id="quiz-lbl-score">Skor: 0</span>
+                    </div>
+                    <h3 id="quiz-txt-question" style="color:#fff; margin-bottom:20px;">Memuat pertanyaan...</h3>
+                    <div class="option-group" id="quiz-box-options"></div>
+                </div>
+
+                <div id="quiz-scoreboard" class="hidden" style="text-align:center;">
+                    <h3>Hasil Evaluasi Anda</h3>
+                    <div class="score-circle" id="quiz-num-score">0</div>
+                    <h4 style="font-size:22px; margin-bottom:10px;" id="quiz-lbl-cat">PREDIKAT</h4>
+                    <p id="quiz-txt-feedback" style="text-align:center; max-width:600px; margin:0 auto 30px auto;"></p>
+                    <button class="btn-action" style="margin: 0 auto;" onclick="initiateQuizMaster()">Ulangi Evaluasi</button>
+                </div>
+            </section>
+
+            <section class="page-card" id="p8">
+                <h2>📚 Referensi & Daftar Pustaka</h2>
+                <hr style="border-color: var(--border); margin-bottom: 20px;">
+                <ul style="list-style:none; display:flex; flex-direction:column; gap:14px; color:#cbd5e1;">
+                    <li><i class="fa-solid fa-bookmark" style="color:var(--accent);"></i> Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. 2022. <em>Dasar-Dasar Teknik Jaringan Komputer dan Telekomunikasi</em>.</li>
+                    <li><i class="fa-solid fa-bookmark" style="color:var(--accent);"></i> DosenIT. 2023. <em>Pengertian Kabel UTP dan Fungsinya dalam Jaringan Komputer</em>.</li>
+                    <li><i class="fa-solid fa-bookmark" style="color:var(--accent);"></i> Linknet.id. 2023. <em>Apa itu Fiber Optik? Pengertian, Jenis, Cara Kerja, dan Fungsinya</em>.</li>
+                </ul>
+            </section>
+
+            <section class="page-card" id="p9">
+                <h2>👤 Biodata Penyusun Modul</h2>
+                <hr style="border-color: var(--border); margin-bottom: 20px;">
+                <div style="display:flex; gap:30px; align-items:center;">
+                    <div style="background:var(--bg-nested); width:120px; height:120px; border-radius:50%; display:flex; align-items:center; justify-content:center; border:2px solid var(--primary);">
+                        <i class="fa-solid fa-user-gear" style="font-size:50px; color:var(--primary);"></i>
+                    </div>
+                    <div>
+                        <h3 style="margin:0 0 6px 0; font-size:22px; color:#fff;">EKA PRASETYA BUDI MULYAWAN</h3>
+                        <p style="margin:0 0 4px 0; color:var(--primary); font-weight:600;">Guru Pengampu Mata Pelajaran DDTJ</p>
+                        <p style="margin:0; font-size:14px; color:var(--text-muted);">Spesialisasi: Bidang Keahlian Teknik Komputer dan Jaringan (TKJ) SMK Kelas X</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer-nav">
+                <button class="btn-action" id="foot-btn-prev"><i class="fa-solid fa-chevron-left"></i> Kembali</button>
+                <button class="btn-action" style="background:rgba(0,240,255,0.05); color:var(--primary); border-color:var(--primary);" id="foot-btn-next">Lanjut <i class="fa-solid fa-chevron-right"></i></button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
